@@ -1,0 +1,29 @@
+/* Call classes with the city */
+.city{
+font-family: Arial, sans-serif;
+font-size:14px;
+color:rgb(255, 149, 223)
+}
+#London{
+background-color:rgb(247, 151, 239);
+border: 1px solid rgb(195, 155, 233);
+padding: 10px;
+margin: 5px;
+}
+
+#Paris{
+background-color:rgb(194, 121, 243);
+border: 1px solid rgb(192, 150, 231);
+padding: 10px;
+margin: 5px;
+}
+
+#Tokyo{
+background-color:rgb(243, 145, 252);
+border: 1px solid rgb(192, 137, 243);
+padding: 10px;
+margin: 5px;
+}
+body{
+    background-color:deeppink
+}
